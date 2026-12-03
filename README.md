@@ -76,7 +76,7 @@
 
 🔽 Ethical AI - Is the design, development and deployment of artificial intelligence systems that align with human values, fairness, transparency, and societal well-being. 
 
-🔮 *Temperature* - A setting controlling randomness in a model output. (Low = predictable, high = creative)      
+🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)    
 
 ### Claude Fundamentals                   
   
