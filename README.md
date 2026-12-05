@@ -78,7 +78,7 @@
 
 🔽 Expert Systems - are AI programs designed to mimic the decision-making abilities of human experts in the specific domains by using knowledge of facts and a set of logical rules to draw conclusions, mainly using if-then rules. Unlike modern machine learning systems that learn from the data, Experts systems rely on explicitly programmed knowledge from domain experts, making them highly interpretable but limited to narrow, well-define problem areas.      
 
-⏫ 
+⏫ Explainable AI(xAI) - are methods and techniques that make AI systems' decisions and predictions understandable to humans, rather than operation as opaque black boxes. The techniques includes feature importance ranking, visualization tools, attention mechanisms, and simplified model approximations that help users understand the input factors contributing logic and effect to the output decisions.
 
 🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)    
 
