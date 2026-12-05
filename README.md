@@ -77,7 +77,8 @@
 🔽 Ethical AI - Is the design, development and deployment of artificial intelligence systems that align with human values, fairness, transparency, and societal well-being.   
 
 🔽 Expert Systems - are AI programs designed to mimic the decision-making abilities of human experts in the specific domains by using knowledge of facts and a set of logical rules to draw conclusions, mainly using if-then rules. Unlike modern machine learning systems that learn from the data, Experts systems rely on explicitly programmed knowledge from domain experts, making them highly interpretable but limited to narrow, well-define problem areas.      
- 
+
+⏫ 
 
 🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)    
 
