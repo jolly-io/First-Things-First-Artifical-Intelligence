@@ -80,6 +80,9 @@
 
 ⏫ Explainable AI(xAI) - are methods and techniques that make AI systems' decisions and predictions understandable to humans, rather than operation as opaque black boxes. The techniques includes feature importance ranking, visualization tools, attention mechanisms, and simplified model approximations that help users understand the input factors contributing logic and effect to the output decisions.
 
+⏫ Federated Learning -  
+
+
 🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)    
 
 ### Claude Fundamentals                   
