@@ -82,6 +82,8 @@
 
 ⏫ Federated Learning - a machine learning approach where a model is trained across multiple decentralized devices or servers that hold local data, without the data ever leaving its original location. Instead of collecting all data in one central location, each device trains the model on its own data and only shares model updates (like adjusted weights) with a central server. This approach improves privacy and security by keeping sensitive data (think health care records, financial information) localized
 
+⏫ 
+
 
 🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)    
 
