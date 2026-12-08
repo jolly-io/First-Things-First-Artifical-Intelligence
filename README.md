@@ -30,7 +30,7 @@
 
 ▶️ Artificial Hivemind - refers to a network systems or agents that share information, coordinate their actions and operate collectively often appearing to function as a single intelligence.
 
-‼️ Attention Mechanism - This is a method in neural networks that helps a model focus on the most relevant parts of the inputs, when producing an output.  For instance, when translating language, it pays attention to the words that matter most for the next translated word. This improves the accuracy and effectiveness of handling long sequences. 
+‼️ Attention Mechanism - This is a method in neural networks that helps a model focus on the most relevant parts of the inputs, when producing an output.  For instance, when translating language, it pays attention to the words that matter most for the next translated word. This improves the accuracy and effectiveness of handling long sequences.  
 
 ▶️ Backpropagation - This is how neural networks learn from mistakes by working backward through the networks to figure  out which part is responsible for the error.        
  
