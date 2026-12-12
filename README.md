@@ -85,7 +85,7 @@
 ⏫ Few-Shot Learning - a machine learning approach where models can learn to recognize or perform new tasks with only a small number of training examples. This is valuable and necessary when data is scarce, expensive or time consuming to label.
 
 
-🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)    
+🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)   
 
 ### Claude Fundamentals                   
   
