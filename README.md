@@ -86,7 +86,7 @@
 
 ⏫ Fine-Tuning - is the process of taking a pre-trained model and further training it on task or domain-specific data; instead of training a model from scratch (with monumental data and computational costs). Fine-Tuning starts with a model that already understands general patterns and adjusts its parameters to perform well on your particular use cases such as adapting a general language model to understand medical terminology or legal documents.
 
-⚛️
+⚛️ Foundation Model - are enormously large-scale AI models, often transformers, trained on vasts amounts of broad, diverse data that can be adapted to perform a wide variety of downstream tasks, serving as foundation for many different applications. 
 
 
 
