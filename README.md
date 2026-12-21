@@ -86,6 +86,8 @@
 
 ⏫ Fine-Tuning - is the process of taking a pre-trained model and further training it on task or domain-specific data; instead of training a model from scratch (with monumental data and computational costs). Fine-Tuning starts with a model that already understands general patterns and adjusts its parameters to perform well on your particular use cases such as adapting a general language model to understand medical terminology or legal documents.
 
+⚛️
+
 
 
 🔮 *Temperature* - A setting controlling randomness in a model output. (Low temperature = predictable, high = creative)   
