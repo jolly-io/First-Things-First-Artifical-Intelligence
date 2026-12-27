@@ -88,6 +88,8 @@
 
 🔽 Frontier Model - is a highly capable, general-purpose AI model at or near the leading edge of AI development. Unlike narrower models designed for specific tasks, frontier models can perform a broad range of complex tasks and generally require substantial data and computing resources to develop.
 
+🔽 
+
 ⚛️ Foundation Model - are enormously large-scale AI models, often transformers, trained on vasts amounts of broad, diverse data that can be adapted to perform a wide variety of downstream tasks, serving as foundation for many different single or multi-purpose applications. 
 
 
