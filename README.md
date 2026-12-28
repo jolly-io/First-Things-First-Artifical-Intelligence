@@ -88,7 +88,7 @@
 
 🔽 Frontier Model - is a highly capable, general-purpose AI model at or near the leading edge of AI development. Unlike narrower models designed for specific tasks, frontier models can perform a broad range of complex tasks and generally require substantial data and computing resources to develop.
 
-🔽 Generative AI - refers to AI systems that create new content like text, images, music, code or video. Chat GPT, Claude, Gemini etc are examples of generative AI systems.
+🔽 Generative AI - refers to AI systems that create new content like text, images, music, code or video. Chat GPT, Claude, Gemini etc are examples of generative AI systems.  
 
 🔽 Generative Adversarial Networks - are a type of AI architecture consisting of two neural networks - a generator and a discriminator, that compete against each other in a process to create realistic synthetic data.
 
