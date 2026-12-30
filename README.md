@@ -26,7 +26,7 @@
 
 ‼️ Adversarial Distillation Attack - This is when an attacher interferes with the process of training  a smaller AI from a larger more powerful one corrupting the lessons the smaller model absorbs.   
 
-▶️ AI Fluency - Refers to the capacity to collaborate productively and responsibly with AI systems through understanding their capabilities, limitations and implications.      
+▶️ AI Fluency - Refers to the capacity to collaborate productively and responsibly with AI systems through understanding their capabilities, limitations and implications.   
 
 ▶️ Artificial Hivemind - refers to a network systems or agents that share information, coordinate their actions and operate collectively often appearing to function as a single intelligence. 
 
