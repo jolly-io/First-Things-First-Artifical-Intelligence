@@ -72,7 +72,7 @@
 
 🔽 Ensemble Methods - are machine learning techniques that combine multiple models(often known as 'weak learners') to produce a single, more accurate and robust prediction than an individual model could achieve alone. By aggregating diverse models, you can reduce errors, minimize overfitting, and improve overall performances.
 
-🔽 Expert Systems - are AI programs designed to mimic the decision-making abilities of human experts in specific domains by using a knowledge base of facts and a set of logical rules to draw conclusions, mainly using *if-then* rules.
+🔽 Expert Systems - are AI programs designed to mimic the decision-making abilities of human experts in specific domains by using a knowledge base of facts and a set of logical rules to draw conclusions, mainly using *if-then* rules. 
 
 🔽 Ethical AI - Is the design, development and deployment of artificial intelligence systems that align with human values, fairness, transparency, and societal well-being.   
 
