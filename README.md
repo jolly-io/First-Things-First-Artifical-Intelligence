@@ -94,7 +94,7 @@
 
 🔽 Generative Pre-Trained Transformer (GPT) - is a family of large language models developed that uses the transformer architecture to generate human-like text based on input prompts. Being Pre-trained means the model is first trained on massive amounts of text from the internet to learn language patterns, grammar, facts and reasoning, then can be fine-tuned or used directly for specific tasks like conversation, writing, translation, or code generation without task-specific training.
 
-⚛️ Foundation Model - are enormously large-scale AI models, often transformers, trained on vasts amounts of broad, diverse data that can be adapted to perform a wide variety of downstream tasks, serving as foundation for many different single or multi-purpose applications.
+⚛️ Foundation Model - are enormously large-scale AI models, often transformers, trained on vasts amounts of broad, diverse data that can be adapted to perform a wide variety of downstream tasks, serving as foundation for many different single or multi-purpose applications. 
  
 ⚛️ Fou
 
