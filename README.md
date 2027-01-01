@@ -96,9 +96,7 @@
 
 🔽 Generative Pre-Trained Transformer (GPT) - is a family of large language models developed that uses the transformer architecture to generate human-like text based on input prompts. Being Pre-trained means the model is first trained on massive amounts of text from the internet to learn language patterns, grammar, facts and reasoning, then can be fine-tuned or used directly for specific tasks like conversation, writing, translation, or code generation without task-specific training.
 
- 
-
-⚛️ 
+⚛️ Graphics Processing Unit (GPU) - is a specialized electronic chip originally designed to rapidly render graphics and images by performing many mathematical calculations simultaneously in parallel.GPUs contains thousands of smaller cores optimized for handling multiple operations at once, making them ideal for the matrix multiplications and parallel computations required in AI and deep learning.
 
 
 
