@@ -88,15 +88,17 @@
 
 🔽 Frontier Model - is a highly capable, general-purpose AI model at or near the leading edge of AI development. Unlike narrower models designed for specific tasks, frontier models can perform a broad range of complex tasks and generally require substantial data and computing resources to develop.
 
+⚛️ Foundation Model - are enormously large-scale AI models, often transformers, trained on vasts amounts of broad, diverse data that can be adapted to perform a wide variety of downstream tasks, serving as foundation for many different single or multi-purpose applications.
+
 🔽 Generative AI - refers to AI systems that create new content like text, images, music, code or video. Chat GPT, Claude, Gemini etc are examples of generative AI systems.  
 
 🔽 Generative Adversarial Networks - are a type of AI architecture consisting of two neural networks - a generator and a discriminator, that compete against each other in a process to create realistic synthetic data.
 
 🔽 Generative Pre-Trained Transformer (GPT) - is a family of large language models developed that uses the transformer architecture to generate human-like text based on input prompts. Being Pre-trained means the model is first trained on massive amounts of text from the internet to learn language patterns, grammar, facts and reasoning, then can be fine-tuned or used directly for specific tasks like conversation, writing, translation, or code generation without task-specific training.
 
-⚛️ Foundation Model - are enormously large-scale AI models, often transformers, trained on vasts amounts of broad, diverse data that can be adapted to perform a wide variety of downstream tasks, serving as foundation for many different single or multi-purpose applications. 
  
-⚛️ Fou
+
+⚛️ 
 
 
 
